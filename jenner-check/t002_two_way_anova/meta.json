@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_two_way_anova",
+  "source_file": "ANOVA_MANOVA.sas",
+  "source_blob_sha": "4c9321fdb937287781cee151614384bda59aae97",
+  "source_commit": "37c03586c2adea0944222c61a6939bc8f5b0e903",
+  "tier": "real_data",
+  "notes": "Lines 25-33 of ANOVA_MANOVA.sas: two-way ANOVA section. PROC GLM with customer_type200*firm_size200 interaction model, LSMEANS with Tukey adjustment. sasuser.hbat200 replaced with inline mock data (20 rows, 2x2 factorial design). ODS RTF dropped."
+}

@@ -1,0 +1,173 @@
+                        customer_type200=1
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  satis200
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                        5.700000    Sum Observations           57.000000
+Std Deviation               0.745356    Variance                    0.555556
+Skewness                   -0.221371    Kurtosis                   -0.923220
+Uncorrected SS            329.900000    Corrected SS                5.000000
+Coeff Variation            13.076421    Std Error Mean              0.235702
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      5.700000  Std Deviation  0.745356
+Median    5.800000  Variance       0.555556
+Mode      4.500000  Range          2.300000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      4.500000
+1%          4.500000
+5%          4.500000
+10%         4.650000
+25% Q1      5.100000
+50% Median  5.800000
+75% Q3      6.200000
+90%         6.650000
+95%         6.800000
+99%         6.800000
+100% Max    6.800000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     4.500000  Value     5.900000
+Value     4.800000  Value     6.100000
+Value     5.100000  Value     6.200000
+Value     5.400000  Value     6.500000
+Value     5.700000  Value     6.800000
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.975536857  0.936908939
+Kolmogorov-Smirnov  0.105776633  0.999073121
+Anderson-Darling    0.142060867      0.15
+Cramer-von Mises    0.020303695  0.998265139
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         24.183051917  0.000000002
+Sign                        5  0.001953125
+Signed Rank                55  0.005062153
+
+
+                        customer_type200=2
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  satis200
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                        6.440000    Sum Observations           64.400000
+Std Deviation               0.960555    Variance                    0.922667
+Skewness                    0.050286    Kurtosis                   -1.834081
+Uncorrected SS            423.040000    Corrected SS                8.304000
+Coeff Variation            14.915456    Std Error Mean              0.303754
+
+        Basic Statistical Measures         
+
+Location            Variability            
+--------  --------  -------------  --------
+Mean      6.440000  Std Deviation  0.960555
+Median    6.450000  Variance       0.922667
+Mode      5.200000  Range          2.600000
+
+Quantiles (Definition 5)
+
+Quantile    Estimate
+----------  --------
+0% Min      5.200000
+1%          5.200000
+5%          5.200000
+10%         5.300000
+25% Q1      5.500000
+50% Median  6.450000
+75% Q3      7.200000
+90%         7.650000
+95%         7.800000
+99%         7.800000
+100% Max    7.800000
+
+         Extreme Observations         
+
+Lowest              Highest           
+--------  --------  --------  --------
+Value     5.200000  Value     6.900000
+Value     5.400000  Value     7.100000
+Value     5.500000  Value     7.200000
+Value     5.800000  Value     7.500000
+Value     6.000000  Value     7.800000
+
+
+
+
+
+
+
+          Tests for Normality          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Shapiro-Wilk        0.905808594  0.25342283
+Kolmogorov-Smirnov  0.183991419  0.828699286
+Anderson-Darling    0.427339707      0.15
+Cramer-von Mises    0.074766374  0.733686089
+
+
+
+
+         Tests for Location          
+
+Test                Statistic   p Value
+------------------  ---------  --------
+Student's t         21.201346887  0.000000005
+Sign                        5  0.001953125
+Signed Rank                55  0.005062153
+
+                             The GLM Procedure                             
+                       Dependent Variable: satis200                        
+
+Source                  DF  Sum of Squares  Mean Square   F Value    Pr > F
+----------------  --------  --------------  -----------  --------  --------
+customer_type200         1         2.73800      2.73800      3.70    0.0702
+Error                   18        13.30400      0.73911                    
+
+Root MSE           0.85972    R-Square            0.1707
+Adj R-Sq            0.1246
+
+  Means for Effect: customer_type200  
+
+Level         Mean   Std Dev         N
+--------  --------  --------  --------
+1          5.70000   0.74536        10
+2          6.44000   0.96056        10
+
+Levene's Test for Homogeneity of Variance
+
+Statistic    Pr > F
+---------  --------
+   2.5255    0.1294
+

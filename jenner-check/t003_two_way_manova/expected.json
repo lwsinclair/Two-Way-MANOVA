@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-06-12T16:18:11Z",
+  "_captured_run_id": "r_019ebca002427a33bb7cca50782f3b2c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 20 rows from DATALINES.",
+    "NOTE: Wrote hbat200 (20 rows, 5 columns).",
+    "NOTE: PROC GLM data=hbat200",
+    "NOTE: LSMEANS OUT dataset written"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

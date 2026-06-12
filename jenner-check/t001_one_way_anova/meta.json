@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_one_way_anova",
+  "source_file": "ANOVA_MANOVA.sas",
+  "source_blob_sha": "4c9321fdb937287781cee151614384bda59aae97",
+  "source_commit": "37c03586c2adea0944222c61a6939bc8f5b0e903",
+  "tier": "real_data",
+  "notes": "Lines 1-22 of ANOVA_MANOVA.sas: one-way ANOVA section. Uses PROC SORT + PROC UNIVARIATE (normality check) + PROC GLM with Tukey means comparison and Levene homogeneity test. sasuser.hbat200 replaced with inline mock data (20 rows, matching column structure). ODS RTF replaced with no-op since RTF output is not needed for testing."
+}

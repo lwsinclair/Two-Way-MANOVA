@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_two_way_manova",
+  "source_file": "ANOVA_MANOVA.sas",
+  "source_blob_sha": "4c9321fdb937287781cee151614384bda59aae97",
+  "source_commit": "37c03586c2adea0944222c61a6939bc8f5b0e903",
+  "tier": "real_data",
+  "notes": "Lines 46-54 of ANOVA_MANOVA.sas: two-way MANOVA section. PROC GLM with three dependent variables (satis200, recommend200, future_purch200), MANOVA statement testing all effects, LSMEANS with OUT=two for downstream plotting. sasuser.hbat200 replaced with inline mock data (20 rows, 2x2 factorial). ODS RTF dropped."
+}
